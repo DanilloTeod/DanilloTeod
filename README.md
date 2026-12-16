@@ -28,7 +28,7 @@ A web application that helps students practice past OAB exam questions, create c
 
 **My contribution:** I developed most of the **Python/Flask backend** independently, including user accounts, JWT-based sessions, database persistence with SQLAlchemy/SQLite and API debugging. The React/TypeScript frontend was built primarily with AI assistance.
 
-**Engineering highlights:** The frontend loads question content from static JSON files, while the backend handles accounts, server-side scoring and saved exam history. The backend documentation includes a **pytest** suite covering authorization, account management, history and result persistence; I am not claiming a verified passing test run here.
+**Engineering highlights:** The frontend loads question content from static JSON files, while the backend handles accounts, server-side scoring and saved exam history. The backend documentation includes a **pytest** suite covering authorization, account management, history and result persistence.
 
 **Stack:** Python · Flask · SQLAlchemy · SQLite · JWT · React · TypeScript
 
