@@ -1,77 +1,77 @@
 <div align="center">
 
-# Danillo Teodoro
+<img src="assets/header.svg" alt="Danillo Teodoro — Software Development & Engineering" width="900">
 
-`Software Development & Engineering`
+**Desenvolvimento back-end · APIs REST · Bancos de dados**
 
-Backend Development · Applied AI · Problem Solving
+Estudando Java e Spring Boot · Aberto a oportunidades de estágio e desenvolvimento júnior
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danillo-teodoro/) [![Email](https://img.shields.io/badge/Email-1B252E?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:danillo.felicio2004@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-1B252E?style=flat-square&logo=github&logoColor=white)](https://github.com/DanilloTeod)
 
-[English](README.md) · [Português](README.pt-BR.md)
+[English](README.md) · **Português**
 
 </div>
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento back-end e engenharia de software. Tenho experiência na criação de soluções para problemas reais, como Simu-OAB e CMDS. Minha trajetória em pesquisa científica e monitoria de Cálculo e Álgebra Linear fortaleceu meu pensamento analítico e minha capacidade de decompor problemas complexos.
+Sou estudante de Análise e Desenvolvimento de Sistemas na UNINTER, com foco em **desenvolvimento back-end e engenharia de software**. Desenvolvo aplicações para necessidades reais, desde uma plataforma de estudos com autenticação e histórico de usuários até uma simulação computacional de colisões de partículas.
+
+Minha experiência em pesquisa científica e ensino fortaleceu meu raciocínio analítico, minha base em modelagem matemática e minha capacidade de decompor problemas complexos.
 
 ## Projetos em destaque
 
-### Simu-OAB
+### 01 · [Simu-OAB](https://simu-oab.vercel.app/) — Plataforma de preparação para o Exame da OAB
 
-Plataforma educacional que centraliza questões da OAB, com simulados personalizados, revisão e histórico de desempenho. Desenvolvi a maior parte da API Flask de forma autônoma, incluindo persistência com SQLAlchemy/SQLite, autenticação JWT e depuração. O front-end React/TypeScript foi desenvolvido principalmente com auxílio de IA.
+Aplicação web para estudar questões de edições anteriores, montar simulados personalizados, revisar erros e acompanhar o desempenho.
 
-![Python](https://img.shields.io/badge/Python-1B252E?style=flat-square&logo=python&logoColor=3776AB) ![Flask](https://img.shields.io/badge/Flask-1B252E?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1B252E?style=flat-square&logo=sqlite&logoColor=44A5D9) ![React](https://img.shields.io/badge/React-1B252E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-1B252E?style=flat-square&logo=typescript&logoColor=3178C6)
+<a href="https://simu-oab.vercel.app/"><img src="https://raw.githubusercontent.com/DanilloTeod/simu-oab/main/docs/capturas/tela-inicial.png" width="760" alt="Interface do Simu-OAB com seleção de exames e opções de estudo"></a>
 
-[Aplicação](https://simu-oab.vercel.app/) · [Frontend](https://github.com/DanilloTeod/simu-oab) · [Backend](https://github.com/DanilloTeod/simu-oab-backend)
+**Minha contribuição:** Desenvolvi a maior parte do **back-end em Python/Flask** de forma autônoma, incluindo contas de usuários, sessões com JWT, persistência com SQLAlchemy/SQLite e depuração de APIs. O front-end em React/TypeScript foi construído principalmente com auxílio de IA.
 
-### CMDS — Collision Molecular Dynamics Simulation
+**Destaques de engenharia:** O front-end carrega as questões de arquivos JSON estáticos; o back-end cuida das contas, da correção no servidor e do histórico persistido. A documentação do back-end descreve uma suíte de testes com **pytest** para autorização, gestão de contas, histórico e persistência de resultados; não estou afirmando ter verificado a execução dos testes nesta revisão.
 
-Projeto de computação científica que modela dinâmica e colisões de partículas em um experimento laboratorial com base na mecânica clássica. Desenvolvi o código da simulação em Python e participei dos experimentos. A validação experimental está em andamento.
+**Tecnologias:** Python · Flask · SQLAlchemy · SQLite · JWT · React · TypeScript
 
-![Python](https://img.shields.io/badge/Python-1B252E?style=flat-square&logo=python&logoColor=3776AB) ![NumPy](https://img.shields.io/badge/NumPy-1B252E?style=flat-square&logo=numpy&logoColor=4DABCF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1B252E?style=flat-square&logo=python&logoColor=white)
+[**Acessar aplicação**](https://simu-oab.vercel.app/) · [**Código do back-end**](https://github.com/DanilloTeod/simu-oab-backend) · [**Código do front-end**](https://github.com/DanilloTeod/simu-oab)
 
-[Repositório](https://github.com/DanilloTeod/CMDS)
+### 02 · [CMDS](https://github.com/DanilloTeod/CMDS) — Collision Molecular Dynamics Simulation
 
-## Competências técnicas
+Projeto de computação científica em Python que modela colisões de partículas em duas dimensões, relacionado a um experimento laboratorial e baseado na mecânica clássica.
 
-**Competências principais**
+<a href="https://github.com/DanilloTeod/CMDS"><img src="https://raw.githubusercontent.com/DanilloTeod/CMDS/main/multiple_particle_fall_600.gif" width="560" alt="Animação do CMDS exibindo trajetórias e colisões de partículas"></a>
 
-![Python](https://img.shields.io/badge/Python-1B252E?style=flat-square&logo=python&logoColor=3776AB) ![Flask](https://img.shields.io/badge/Flask-1B252E?style=flat-square&logo=flask&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1B252E?style=flat-square&logo=sqlalchemy&logoColor=D71F00) ![JavaScript](https://img.shields.io/badge/JavaScript-1B252E?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-1B252E?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1B252E?style=flat-square&logo=css&logoColor=663399) ![Git](https://img.shields.io/badge/Git-1B252E?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1B252E?style=flat-square&logo=github&logoColor=white)
+**Minha contribuição:** Desenvolvi integralmente o código da simulação e participei da etapa laboratorial. O programa recebe parâmetros físicos e numéricos configuráveis, gera trajetórias e exporta uma visualização animada.
 
-**Conhecimentos técnicos**
+**Destaques de engenharia:** Simulação orientada a parâmetros, cálculos de colisão, inicialização aleatória reproduzível por semente configurável e arquivos de saída para análise. **A validação experimental continua em andamento.**
 
-![SQL](https://img.shields.io/badge/SQL-1B252E?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1B252E?style=flat-square&logo=sqlite&logoColor=44A5D9) ![JWT](https://img.shields.io/badge/JWT-1B252E?style=flat-square&logo=jsonwebtokens&logoColor=white)
+**Tecnologias:** Python · NumPy · Matplotlib · ImageIO
 
-**Em estudo**
+[**Explorar código e simulação**](https://github.com/DanilloTeod/CMDS)
 
-![Java](https://img.shields.io/badge/Java-1B252E?style=flat-square&logo=openjdk&logoColor=F89820) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1B252E?style=flat-square&logo=springboot&logoColor=6DB33F) ![React](https://img.shields.io/badge/React-1B252E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-1B252E?style=flat-square&logo=typescript&logoColor=3178C6)
+## Tecnologias e ferramentas
 
-**Computação científica**
+**Experiência prática**
 
-![NumPy](https://img.shields.io/badge/NumPy-1B252E?style=flat-square&logo=numpy&logoColor=4DABCF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1B252E?style=flat-square&logo=python&logoColor=white) ![ImageIO](https://img.shields.io/badge/ImageIO-1B252E?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1B252E?style=flat-square&logo=python&logoColor=3776AB) ![Flask](https://img.shields.io/badge/Flask-1B252E?style=flat-square&logo=flask&logoColor=FFFFFF) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1B252E?style=flat-square&logo=sqlalchemy&logoColor=D71F00) ![SQLite](https://img.shields.io/badge/SQLite-1B252E?style=flat-square&logo=sqlite&logoColor=44A5D9) ![JavaScript](https://img.shields.io/badge/JavaScript-1B252E?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Git](https://img.shields.io/badge/Git-1B252E?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1B252E?style=flat-square&logo=github&logoColor=FFFFFF)
 
-## Engenharia de software
+**Em aprendizado e aperfeiçoamento**
 
-HTTP e APIs REST · Modelagem de bancos de dados · Autenticação JWT · Controle de versão · Testes e depuração de APIs
+![Java](https://img.shields.io/badge/Java-1B252E?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1B252E?style=flat-square&logo=springboot&logoColor=6DB33F) ![React](https://img.shields.io/badge/React-1B252E?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-1B252E?style=flat-square&logo=typescript&logoColor=3178C6)
+
+**Conhecimentos complementares:** SQL e modelagem de bancos de dados (em desenvolvimento), HTTP/APIs REST, autenticação, depuração de APIs, NumPy, Matplotlib e computação científica.
 
 ## Experiência e formação
 
-- Análise e Desenvolvimento de Sistemas — UNINTER · Dez/2026–atual
-- Instrutor de Informática e Programação — 7PLAYCURSOS · Mai/2026–atual. Lógica de programação, Python e Pygame.
-- Pesquisador de Iniciação Científica — IFES · Set/2023–Ago/2025. 2.120 horas de pesquisa em sistemas complexos, modelagem computacional, literatura científica e experimentos laboratoriais.
-- Monitor de Cálculo e Álgebra Linear — IFES · Abr–Dez/2024. Orientação a estudantes de Física e Engenharia de Produção.
-- Apresentação de pôster científico — SBPMat · 2024.
+- **Análise e Desenvolvimento de Sistemas** — UNINTER · Desde dez/2026.
+- **Instrutor de Programação** — 7PLAYCURSOS · Desde mai/2026. Lógica de programação, Python e Pygame.
+- **Iniciação Científica** — IFES · Set/2023–ago/2025. Modelagem computacional, literatura científica e experimentos laboratoriais; apresentação de pôster na **SBPMat 2024**.
+- **Monitor de Cálculo e Álgebra Linear** — IFES · Abr–dez/2024. Apoio a estudantes de Física e Engenharia de Produção.
 
-## Objetivos profissionais
-
-Atualmente estudo Java e Spring Boot, com interesse em engenharia back-end e IA aplicada à engenharia de software. Busco oportunidades de estágio e desenvolvimento júnior para contribuir com soluções que gerem valor.
-
-## Atividade no GitHub
+<details>
+<summary><strong>Atividade no GitHub</strong></summary>
 
 <div align="center">
-
-[![GitHub contribution streak](https://streak-stats.demolab.com/?user=DanilloTeod&theme=github-dark&hide_border=true)](https://github.com/DanilloTeod)
-
+<img src="https://streak-stats.demolab.com/?user=DanilloTeod&theme=github-dark&hide_border=true" width="430" alt="Estatísticas de contribuições no GitHub">
 </div>
+
+</details>
