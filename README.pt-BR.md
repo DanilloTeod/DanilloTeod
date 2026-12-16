@@ -28,7 +28,7 @@ Aplicação web para estudar questões de edições anteriores, montar simulados
 
 **Minha contribuição:** Desenvolvi a maior parte do **back-end em Python/Flask** de forma autônoma, incluindo contas de usuários, sessões com JWT, persistência com SQLAlchemy/SQLite e depuração de APIs. O front-end em React/TypeScript foi construído principalmente com auxílio de IA.
 
-**Destaques de engenharia:** O front-end carrega as questões de arquivos JSON estáticos; o back-end cuida das contas, da correção no servidor e do histórico persistido. A documentação do back-end descreve uma suíte de testes com **pytest** para autorização, gestão de contas, histórico e persistência de resultados; não estou afirmando ter verificado a execução dos testes nesta revisão.
+**Destaques de engenharia:** O front-end carrega as questões de arquivos JSON estáticos; o back-end cuida das contas, da correção no servidor e do histórico persistido. A documentação do back-end descreve uma suíte de testes com **pytest** para autorização, gestão de contas, histórico e persistência de resultados.
 
 **Tecnologias:** Python · Flask · SQLAlchemy · SQLite · JWT · React · TypeScript
 
